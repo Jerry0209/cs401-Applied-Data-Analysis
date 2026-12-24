@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .obsidian/
+
+# large datasets for the Scaling up exercises (download from the links in the notebooks)
+Exercises/11 - Scaling up/*.json.gz
